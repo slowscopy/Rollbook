@@ -189,17 +189,18 @@ try{
 <main class="wrap">
 <section id="privacy" class="prose" style="border-top:0">
     <h2><span data-zh>隐私政策</span><span data-en>Privacy Policy</span></h2>
-    <p class="h2note"><span data-zh>最后更新于 2026 年 12 月 17 日</span><span data-en>Last updated December 17, 2026</span></p>
+    <p class="h2note"><span data-zh>最后更新于 2026 年 12 月 26 日</span><span data-en>Last updated December 26, 2026</span></p>
 
     <div data-zh>
       <h3>1. 适用范围与联系方式</h3>
-      <p>本政策适用于 iOS App“一卷 Rollbook”（以下简称“一卷”）及本网站。部分功能及对应权限仅在支持该功能的版本中提供；相机、定位等数据处理以你实际使用的功能和授权情况为准。一卷由独立开发者 Jovany Liu 开发和维护。对本政策或你的数据有任何疑问，请来信 <a href="mailto:slowscopy@gmail.com">slowscopy@gmail.com</a>。</p>
+      <p>本政策适用于 iOS App“一卷 Rollbook”（以下简称“一卷”）及本网站。本页同时说明 2.43.1 及后续版本的处理方式。不同版本提供的功能和权限可能不同，具体取决于你安装的版本、使用的功能和授予的权限。一卷由独立开发者 Jovany Liu 开发和维护。对本政策或你的数据有任何疑问，请来信 <a href="mailto:slowscopy@gmail.com">slowscopy@gmail.com</a>。</p>
       <p>一卷<strong>无需注册账号</strong>，没有用于收集胶片档案或照片的开发者服务器，也不出售个人信息。App 的联网功能包括可选 iCloud 备份、Apple 地图服务与 StoreKit 内购；主动反馈邮件、外部链接及本网站托管的处理方式分别见下文。</p>
 
       <h3>2. 一卷处理哪些数据</h3>
       <ul>
         <li><strong>你录入的记录</strong>：胶片档案、拍摄与曝光参数、测光结果、冲洗记录、配方、药水与器材库存、备注和评价等。</li>
         <li><strong>照片</strong>　包括你导入的成片或扫描件、拍摄记录中的参考照片、器材图片，以及你用即时胶片相机拍下的照片。</li>
+        <li><strong>调色、观片台和自由冲洗</strong>　调色参数、保存的观片台布局、导入布局的外部照片副本，以及自由冲洗的配方、进度和药液用量记录可保存在本机。仅开启观片台灯光不会生成照片档案。</li>
         <li><strong>地点信息</strong>　包括记录曝光时取得的坐标与精度、解析出的地名、手动选择的地点、导入照片自带的地点，以及你在即时胶片相机中选择记录的拍摄位置。</li>
         <li><strong>App 设置与专业版状态</strong>：语言、配色、提醒等偏好设置；是否已购买专业版，由 Apple 的 StoreKit 在设备上提供。</li>
       </ul>
@@ -207,10 +208,11 @@ try{
 
       <h3>3. 相机与照片</h3>
       <ul>
-        <li><strong>相机</strong>　经你授权后，一卷会在测光时使用相机实时取景、检查区域测光的取景变化，也可以在记录曝光时拍摄参考照片。即时胶片相机使用相机取景和拍照。测光和图像处理在设备上完成。</li>
-        <li><strong>读取照片</strong>　你可以用系统照片选择器导入照片。为读取所选扫描件的原始文件并保留 TIFF 格式及颜色配置，一卷可能另行请求照片库的读写权限。你可以限制允许访问的照片。若所选原件不在授权范围内，可能无法读取该原件。</li>
-        <li><strong>保存照片</strong>　即时胶片相机会把成片保存到系统相册，打开「另存拍照原图」后还会保存原图。保存相机照片或导出到系统相册时，若尚无写入权限，一卷会请求添加照片的权限。待保存的拍摄文件可能暂存在本机，以便在保存中断后重试。</li>
-        <li><strong>导出照片中的信息</strong>：“原始文件导出”保留原文件已有的 EXIF/GPS 信息；“带档案信息导出”会根据可用记录和格式支持，在副本中写入拍摄时间、相机、镜头、光圈、快门、ISO 及 GPS 地点，保存到“照片”时也可设置资产的位置与时间。原始归档文件不因增强导出而被改写。分享前请检查元数据，接收方可能读取其中的地点等信息。</li>
+        <li><strong>相机</strong>　经你授权后，一卷会在测光时使用相机实时取景、检查区域测光的取景变化，也可以在记录曝光时拍摄参考照片。即时胶片相机使用相机取景和拍照。你也可以用相机扫描自由配方二维码。测光和图像处理在设备上完成。</li>
+        <li><strong>麦克风</strong>　仅在你开启有声实况并授权麦克风后，才会录下拍摄现场的声音。声音会随实况照片保存。长按相机中的实况按钮，选择「无声实况」即可保留动态画面而不录音，也可选择「关闭实况」。你还可以在系统设置中撤销麦克风权限。</li>
+        <li><strong>读取照片</strong>　你可以用系统照片选择器导入照片。为读取所选扫描件的原始文件并保留 TIFF 格式及颜色配置，一卷可能另行请求照片库的读写权限。从系统相册回看一卷拍摄的成片也需要获准读取相应照片。你可以限制允许访问的照片。如果只允许访问部分照片，一卷可能无法读取授权范围以外的原件或在回看时显示这些照片。</li>
+        <li><strong>保存照片</strong>　即时胶片相机会把成片保存到系统相册，打开「另存拍照原图」后还会保存原图。保存相机照片或将照片或自由配方二维码导出到系统相册时，若尚无写入权限，一卷会请求添加照片的权限。待保存的拍摄文件可能暂存在本机，以便在保存中断后重试。</li>
+        <li><strong>导出照片中的信息</strong>：在 2.53.1 中，调色界面的单张和批量导出都保存调色后的效果。胶片档案里的「导出原始文件」保留原文件已有的 EXIF/GPS 信息。「带档案信息导出」会根据可用记录和格式支持，在副本中写入拍摄时间、相机、镜头、光圈、快门、ISO 及 GPS 地点，保存到“照片”时也可设置资产的位置与时间。原始归档文件不因增强导出而被改写。分享前请检查元数据，接收方可能读取其中的地点等信息。</li>
       </ul>
 
       <h3>4. 位置信息与 Apple 地图服务</h3>
@@ -229,17 +231,18 @@ try{
         <li><strong>iCloud 备份默认关闭</strong>，需要你在一卷的“设置 &gt; iCloud 备份”中主动开启。开启后，数据保存在你自己 Apple 账户下、一卷专用的 iCloud 私有数据库中，开发者无法访问。</li>
         <li><strong>备份内容</strong>：
           <ul>
-            <li>“完整备份”包括档案等资料（含地点信息）、器材自定义图片、胶片照片原图和拍摄参考照片；</li>
-            <li>“轻量备份”只包括资料和器材自定义图片，不上传胶片照片原图和参考照片。</li>
+            <li>两种备份都可包含地点、调色参数、已保存的观片台布局、冲洗进度、药液用量等记录和器材自定义图片。</li>
+            <li>只有完整备份还会上传可用的胶片档案照片原图、拍摄参考照片和观片台外部原件。轻量备份保留布局和引用，恢复后部分照片可能无法显示。</li>
           </ul>
         </li>
+        <li>恢复资料后，照片可能仍在下载。接管备份会将这台设备设为后续备份的写入设备。旧版一卷可能无法读取新版备份，换机前请另存完整备份。</li>
         <li>关闭 iCloud 备份会停止之后的上传，但<strong>不会删除</strong>已经存放在 iCloud 中的数据。使用“清空本机数据”也不会删除 iCloud 中的数据。</li>
         <li>如需删除云端数据，请在 iOS 的 iCloud 储存空间管理中查找一卷，并使用系统提供的删除数据操作；不同系统版本与账户状态的入口可能不同。可参考 <a href="https://support.apple.com/zh-cn/guide/icloud/mm62d92d6b3e/icloud">Apple 关于第三方 App 的 iCloud 数据说明</a>。若没有显示相应入口，请联系 Apple 支持或来信求助，不要把关闭 App 内备份开关当作删除成功。此 App 内备份与 iPhone 的整机 iCloud 备份是不同功能，系统备份请另行管理。</li>
       </ul>
 
       <h3>6. 备份文件与导出</h3>
       <ul>
-        <li>在「设置 &gt; 备份与恢复」中可以导出本地备份文件（.rollbookbackup）。完整备份包含资料和照片原图，也可能包含回收站中尚未彻底删除的记录和关联文件。</li>
+        <li>在「设置 &gt; 备份与恢复」中可以导出本地备份文件（.rollbookbackup）。轻量备份可保留记录、布局和器材自定义图片，不含胶片照片原图、拍摄参考照片及观片台外部原件。完整备份包含资料、可用的照片原图和观片台外部原件，也可能包含回收站中尚未彻底删除的记录和关联文件。</li>
         <li><strong>备份文件不加密</strong>，里面包含你的记录和地点等信息。请把它保存在可信的位置，分享前请确认接收方。</li>
         <li>从备份文件恢复，仅支持全新安装或没有数据的状态。</li>
       </ul>
@@ -262,12 +265,12 @@ try{
       </ul>
 
       <h3>10. 如何撤回系统权限</h3>
-      <p>你可以随时在 iPhone 的“设置”中找到“一卷”，关闭相机、定位、照片、通知等权限。定位也可以在“设置 &gt; 隐私与安全性 &gt; 定位服务”中修改，Face ID 授权可以在“设置 &gt; 面容 ID 与密码 &gt; 其他 App”中修改。拒绝权限会限制需要该权限的部分，例如无法取景测光或保存到照片库；拒绝定位仍可记录曝光。设备身份验证属于 App 内访问控制，不等于对导出备份文件加密。</p>
+      <p>你可以随时在 iPhone 的“设置”中找到“一卷”，关闭相机、麦克风、定位、照片、通知等权限。定位也可以在“设置 &gt; 隐私与安全性 &gt; 定位服务”中修改，Face ID 授权可以在“设置 &gt; 面容 ID 与密码 &gt; 其他 App”中修改。拒绝权限会限制需要该权限的部分，例如无法取景测光或保存到照片库；拒绝定位仍可记录曝光。设备身份验证属于 App 内访问控制，不等于对导出备份文件加密。</p>
 
       <h3>11. 第三方服务与数据共享</h3>
       <ul>
         <li>一卷<strong>不含广告、统计分析或用户追踪 SDK</strong>，不出售或出租你的数据，也不会为广告目的与他人共享数据。</li>
-        <li>一卷用到的 Apple 服务包括 iCloud（仅在你开启 iCloud 备份时使用）、Apple 地图服务和 App Store 内购，相关数据由 Apple 按照 <a href="https://www.apple.com.cn/legal/privacy/">Apple 隐私政策</a> 处理。</li>
+        <li>一卷用到的 Apple 服务包括 iCloud（用于你选择的云端备份与恢复）、Apple 地图服务和 App Store 内购，相关数据由 Apple 按照 <a href="https://www.apple.com.cn/legal/privacy/">Apple 隐私政策</a> 处理。</li>
         <li>一卷使用 ZIPFoundation、libjpeg-turbo、libtiff 等组件在设备上打包备份和处理图像；这些处理不会把图像发送给这些组件的维护者。</li>
         <li>你在 App 中点开的外部链接（例如厂商资料页面）会在浏览器中打开，此时适用对方网站的隐私政策。</li>
         <li>本网站托管在 GitHub Pages。按照 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub 的说明</a>，访问 GitHub Pages 网站时，访问者的 IP 地址会被记录，并出于安全目的保存。本网站只在你的浏览器中记住语言和深浅色偏好，不使用统计或广告脚本。</li>
@@ -282,13 +285,14 @@ try{
 
     <div data-en>
       <h3>1. Scope and contact</h3>
-      <p>This policy applies to the iOS app 一卷 Rollbook (“Rollbook”) and this website. Some features and permissions are available only in versions that support them. Camera, location and other processing depend on the features you use and the permissions you grant. Rollbook is developed and maintained by independent developer Jovany Liu. For any question about this policy or your data, write to <a href="mailto:slowscopy@gmail.com">slowscopy@gmail.com</a>.</p>
+      <p>This policy applies to the iOS app 一卷 Rollbook (“Rollbook”) and this website. This page covers version 2.43.1 and later releases. Features and permissions vary by version. How your data is handled depends on the version installed, the features you use and the permissions you grant. Rollbook is developed and maintained by independent developer Jovany Liu. For any question about this policy or your data, write to <a href="mailto:slowscopy@gmail.com">slowscopy@gmail.com</a>.</p>
       <p>Rollbook <strong>requires no account</strong> and has no developer-operated server for collecting film archives or photos. We do not sell personal information. Network features include optional iCloud backup, Apple Maps services and StoreKit purchases. Voluntary support email, external links and this website’s hosting are described separately below.</p>
 
       <h3>2. Data Rollbook processes</h3>
       <ul>
         <li><strong>Your records</strong>: film archives, shot and exposure settings, metering results, processing sessions, recipes, chemical and gear inventory, notes and ratings.</li>
         <li><strong>Photos.</strong> These include photos and scans you import, reference shots saved with exposure records, gear images, and pictures taken with Instant Film Camera.</li>
+        <li><strong>Editing, Light Table and Freeform Development.</strong> Your device may store edits, saved Light Table layouts, copies of external photos you add to those layouts, and your development recipes, progress and chemical usage. Turning on the Light Table light alone creates no photo record.</li>
         <li><strong>Location.</strong> This includes coordinates and accuracy recorded with an exposure, place names, locations you select, location data in imported photos, and shooting locations you choose to record in Instant Film Camera.</li>
         <li><strong>App settings and Pro status</strong>: preferences such as language, color and reminders. Whether you own Rollbook Pro is provided on your device by Apple’s StoreKit.</li>
       </ul>
@@ -296,10 +300,11 @@ try{
 
       <h3>3. Camera and photos</h3>
       <ul>
-        <li><strong>Camera.</strong> With your permission, Rollbook uses the camera for live metering, to check for framing changes during area metering, and to take reference photos with exposure records. Instant Film Camera uses it for the viewfinder and capture. Metering and image processing take place on your device.</li>
-        <li><strong>Reading photos.</strong> You can import photos through the system picker. To read a selected scan’s original file and preserve its TIFF format and color profile, Rollbook may also request read and write access to your photo library. You can limit which photos it can access. Rollbook may be unable to retrieve an original outside that selection.</li>
-        <li><strong>Saving photos.</strong> Instant Film Camera saves finished shots to Photos. Also Save Original keeps a second, unedited copy. Rollbook requests permission to add photos when needed for camera shots or exports to Photos. Pending shots may be stored temporarily on your device so you can retry an interrupted save.</li>
-        <li><strong>Information in exported photos</strong>: “Original File” export retains existing EXIF/GPS metadata. “Export with Archive Information” writes available capture time, camera, lens, aperture, shutter speed, ISO and GPS location into a copy where the format supports it. Saving that export to Photos can also set the asset’s location and time. This does not modify the archived original. Check metadata before sharing: recipients may be able to read location and other details.</li>
+        <li><strong>Camera.</strong> With your permission, Rollbook uses the camera for live metering, to check for framing changes during area metering, and to take reference photos with exposure records. Instant Film Camera uses it for the viewfinder and capture. You can also use the camera to scan custom recipe QR codes. Metering and image processing take place on your device.</li>
+        <li><strong>Microphone.</strong> Ambient sound is recorded only when you enable Live Photos with sound and grant microphone access. It is saved with the Live Photo. Touch and hold the Live Photos button in the camera and choose “Silent Live Photo” to keep motion without recording audio, or “Turn off Live Photos” to disable Live Photos. You can also revoke microphone access in Settings.</li>
+        <li><strong>Reading photos.</strong> You can import photos through the system picker. To read a selected scan’s original file and preserve its TIFF format and color profile, Rollbook may also request read and write access to your photo library. To show earlier shots from your Photos library in Rollbook, the app needs permission to read them. If you allow access to selected photos only, Rollbook may be unable to retrieve originals or show earlier shots outside that selection.</li>
+        <li><strong>Saving photos.</strong> Instant Film Camera saves finished shots to Photos. Also Save Original keeps a second, unedited copy. Rollbook requests permission to add photos when needed for camera shots or exports to Photos. Pending shots may be stored temporarily on your device so you can retry an interrupted save. You can also save custom recipe QR codes to Photos.</li>
+        <li><strong>Information in exported photos</strong>: In 2.53.1, both single and batch exports from the editor save the edited result. In the film archive, “Export Original Files” preserves existing EXIF/GPS metadata. “Export with Archive Info” writes available capture time, camera, lens, aperture, shutter speed, ISO and GPS location into a copy where the format supports it. Saving that export to Photos can also set the asset’s location and time. This does not modify the archived original. Check metadata before sharing: recipients may be able to read location and other details.</li>
       </ul>
 
       <h3>4. Location and Apple Maps services</h3>
@@ -318,17 +323,18 @@ try{
         <li><strong>iCloud Backup is off by default.</strong> You turn it on yourself under Settings &gt; iCloud Backup in Rollbook. Once on, data is kept in a private iCloud database dedicated to Rollbook under your own Apple Account, which the developer cannot access.</li>
         <li><strong>What is backed up</strong>:
           <ul>
-            <li>“Full Backup” includes your records (including location), custom gear images, original film photos and shot reference photos.</li>
-            <li>“Lightweight Backup” includes only your records and custom gear images. Original film photos and reference photos are not uploaded.</li>
+            <li>Both backup modes may include locations, edits, saved viewing layouts, processing progress, chemical usage records and custom gear images.</li>
+            <li>Only full backups also upload available original film photos, reference shots and external originals used in viewing layouts. Lightweight backups retain layouts and references, so some images may be unavailable after a restore.</li>
           </ul>
         </li>
+        <li>Photos may still be downloading after your records are restored. Taking over makes the current device the writer of future backups. Older versions of Rollbook may not read new backups. Export a full backup before switching devices.</li>
         <li>Turning iCloud Backup off stops future uploads but <strong>does not delete</strong> data already in iCloud. “Clear Data on This Device” does not delete iCloud data either.</li>
         <li>To delete cloud data, look for Rollbook in iOS iCloud storage management and use the deletion control provided by the system. Availability and menu names can vary with iOS and account state. See <a href="https://support.apple.com/en-us/guide/icloud/mm62d92d6b3e/icloud">Apple’s guidance on third-party app data in iCloud</a>. If no entry is shown, contact Apple Support or email us for help; switching off backup in Rollbook is not confirmation of deletion. This in-app backup is separate from iPhone device backups in iCloud, which you manage separately.</li>
       </ul>
 
       <h3>6. Backup files and exports</h3>
       <ul>
-        <li>In Settings &gt; Backup &amp; Restore, you can export a local backup file (.rollbookbackup). Full backups contain records and original photos. They may also include items still in the Trash and their associated files.</li>
+        <li>In Settings &gt; Backup &amp; Restore, you can export a local backup file (.rollbookbackup). Lightweight backups can retain records, layouts and custom gear images. They omit original film photos, reference shots and external Light Table originals. Full backups contain records, available original photos and external originals used in viewing layouts. They may also include items still in the Trash and their associated files.</li>
         <li><strong>Backup files are not encrypted</strong> and contain your records, including location. Keep them somewhere you trust, and check who you are sending them to before you share them.</li>
         <li>A backup file can be restored only on a fresh installation or when the app has no data.</li>
       </ul>
@@ -351,12 +357,12 @@ try{
       </ul>
 
       <h3>10. Withdrawing system permissions</h3>
-      <p>You can turn off camera, location, photos, notifications and other permissions at any time under Rollbook in the iPhone Settings app. Location can also be changed under Settings &gt; Privacy &amp; Security &gt; Location Services, and Face ID access under Settings &gt; Face ID &amp; Passcode &gt; Other Apps. Declining a permission limits the part that requires it, such as camera metering or saving to Photos; recording an exposure still works without location permission. Device authentication is in-app access control and does not encrypt exported backup files.</p>
+      <p>You can turn off camera, microphone, location, photos, notifications and other permissions at any time under Rollbook in the iPhone Settings app. Location can also be changed under Settings &gt; Privacy &amp; Security &gt; Location Services, and Face ID access under Settings &gt; Face ID &amp; Passcode &gt; Other Apps. Declining a permission limits the part that requires it, such as camera metering or saving to Photos; recording an exposure still works without location permission. Device authentication is in-app access control and does not encrypt exported backup files.</p>
 
       <h3>11. Third-party services and data sharing</h3>
       <ul>
         <li>Rollbook contains <strong>no advertising, analytics or user-tracking SDKs</strong>. It does not sell or rent your data, and does not share it with anyone for advertising.</li>
-        <li>The Apple services Rollbook uses are iCloud (only when you turn on iCloud Backup), Apple Maps services and App Store in-app purchases. Apple handles the related data under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+        <li>The Apple services Rollbook uses are iCloud (for backup and restore when you use those features), Apple Maps services and App Store in-app purchases. Apple handles the related data under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
         <li>Components such as ZIPFoundation, libjpeg-turbo and libtiff package backups and process images on your device. These operations do not send images to the component maintainers.</li>
         <li>External links you open in the app, such as manufacturer data sheets, open in your browser and are covered by those websites’ own privacy policies.</li>
         <li>This website is hosted on GitHub Pages. According to <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub’s documentation</a>, when a GitHub Pages site is visited, the visitor’s IP address is logged and stored for security purposes. This website only remembers your language and light or dark preference in your browser, and uses no analytics or advertising scripts.</li>
